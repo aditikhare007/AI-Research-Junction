@@ -7,7 +7,7 @@
 ### **Enterprise AI Product, Platform, Architecture, Strategy & Applied Research Leader**  
 Architecting and scaling **production-grade AI systems globally** — Championed 0 → 1 Enterprise AI Products and Platforms from Strategic Vision to Global Adoption, Operational Impact, and Measurable ROI
 
-## 🌐 Presence  
+## 🌐 Global Presence  
 
 🌐 Website: [aditikhare.com](https://aditikhare.com)  
 🔗 GitHub: [aditikhare007](https://github.com/aditikhare007)  
