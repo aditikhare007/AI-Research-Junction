@@ -1,56 +1,57 @@
+
 [
+  {
+    "title": "SKILL LOCK-IN: SILENT RETIREMENT FAILURES IN SELF-EVOLVING LLM SKILL LIBRARIES",
+    "summary": "From skill accumulation to intelligent skill lifecycle management—examining how self-evolving LLM systems silently retain outdated, redundant, or underutilized skills. The research highlights skill retirement as a critical capability for preventing knowledge lock-in, controlling skill-library complexity, and sustaining continuous agent evolution.",
+    "category": "Self-Evolving Agents + Agent Harness Engineering + Skill Management + Skill Lifecycle Management + Skill Retirement + Knowledge Evolution + Agent Memory + Autonomous Learning + Context Engineering + Agent Optimization",
+    "link": "https://arxiv.org/pdf/2612.38463"
+  },
+  {
+    "title": "Beyond Multimodality: Engineering Modality-Agnostic AI Agents",
+    "summary": "How Omni-Agent transforms foundation models into universal perception and reasoning systems through intelligent harness engineering.",
+    "category": "Multimodal AI + Omni-Agent + Agent Harness Engineering + Modality-Agnostic Agents + Foundation Models + Universal Perception + Multimodal Reasoning + Autonomous Agents + Agent Architecture + AI Systems Engineering",
+    "link": "https://arxiv.org/pdf/2612.35524"
+  },
+  {
+    "title": "BEYOND MODEL INTELLIGENCE: THE ARCHITECTURE OF GOVERNED AUTONOMY",
+    "summary": "From model intelligence to governed autonomous systems—examining how agent harnesses shape autonomous behavior, influence safety boundaries, and reshape the architecture of autonomous AI systems.",
+    "category": "Agent Harness Engineering + Governed Autonomy + Agentic AI + AI Governance + Autonomous Systems + AI Safety + Control Architecture + Agent Orchestration + Runtime Governance + Responsible AI",
+    "link": "https://arxiv.org/pdf/2612.09954"
+  },
+  {
+    "title": "From Algorithmic Compression to Agentic Discovery: Rethinking LLM Memory Optimization",
+    "summary": "From static compression algorithms to agent-driven memory optimization—exploring how autonomous search, experimental learning, and specialized compressor design unlock new frontiers in KV-cache efficiency while preserving model quality.",
+    "category": "Agentic Discovery + LLM Memory Optimization + KV-Cache Compression + Context Engineering + Autonomous Search + Experimental Learning + Compressor Design + Inference Optimization + Memory Efficiency + Long-Context LLMs",
+    "link": "https://arxiv.org/pdf/2612.03651"
+  },
+  {
+    "title": "BEYOND STATIC LEARNING: Engineering the Self-Evolving Intelligence Architecture",
+    "summary": "From static training pipelines to continuously evolving agent intelligence—exploring how adaptive task evolution, trace-driven reinforcement learning, and independent verification redefine the development of autonomous AI agents.",
+    "category": "Self-Evolving Agents + Agent Harness Engineering + Trace-Driven Reinforcement Learning + Adaptive Task Evolution + Independent Verification + Autonomous Learning + Agent Intelligence + Continuous Improvement + Agent Architecture + Reinforcement Learning",
+    "link": "https://arxiv.org/pdf/2612.21970"
+  },
+  {
+    "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+    "summary": "From static agent memory to self-evolving intelligence infrastructure—demonstrating how context folding and selective skill deletion transform experimental history into sustained agent improvement. The MLEvolver architecture achieves a 72.7% medal rate on MLE-Bench Lite and a 94% fast₁ score on KernelBench Level 3.",
+    "category": "Autoresearch + Agent Harness Engineering + Self-Evolving Agents + Context Engineering + Context Folding + Agent Memory + Skill Management + Selective Skill Deletion + Experimental Learning + Long-Horizon Reasoning + MLEvolver + Autonomous Research + Recursive Optimization + Agent Evolution + Inference Efficiency",
+    "link": "https://arxiv.org/pdf/2611.28244"
+  },
+  {
+    "title": "Language Model Harnesses Can Be Compositional Generalizers",
+    "summary": "From model-centric generalization to harness-driven intelligence—demonstrating how programmatic context management, task decomposition, recursive sub-agent execution, and surrogate harness training enable language models to generalize across longer and previously unseen problems.",
+    "category": "Agent Harness Engineering + Compositional Generalization + Recursive Language Models + RLM + Programmatic Context Management + Task Decomposition + Recursive Sub-Agent Execution + Surrogate Harness Training + Long-Horizon Reasoning + Context Offloading + Test-Time Compute + Inference Efficiency",
+    "link": "https://arxiv.org/pdf/2611.28298v1"
+  },
+  {
+    "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
+    "summary": "From similarity-based retrieval to utility-driven memory intelligence—reframing agent memory around the usefulness of stored knowledge for the current task rather than semantic similarity alone. Utility-oriented retrieval improves memory ranking and decision-aware information access in long-horizon agent systems.",
+    "category": "Jetriever + Agent Memory + Utility-Based Retrieval + Memory Intelligence + Decision Models + Utility Scoring + Contextual Relevance + Memory Ranking + Agentic Memory + Semantic Search + LLM Agents + Long-Term Memory + Context Intelligence + Retrieval Optimization",
+    "link": "https://arxiv.org/pdf/2611.21478"
+  },
   {
     "title": "Engineering the Evolution of Agentic Intelligence",
     "summary": "From fitness-driven optimization to execution-guided architectural evolution—leveraging successful and failed execution evidence to discover, recombine, and optimize high-performing AI agent designs.",
     "category": "Agentic Intelligence + Agent Architecture Evolution + Execution-Guided Optimization + Fitness-Driven Optimization + Agent Design + Self-Improving AI + Evolutionary Optimization + Execution Feedback + Agent Harness Engineering",
     "link": "https://arxiv.org/pdf/2611.23509"
-  },
-  {
-    "title": "Engineering Regression-Resistant Self-Improving AI",
-    "summary": "From unrestricted harness modification to regret-guided evolution—preserving mastered capabilities, controlling regressions, and enabling continual agent improvement without model-weight updates.",
-    "category": "Self-Improving AI + Regression-Resistant AI + Agent Harness Engineering + Regret-Guided Optimization + Continual Learning + Capability Preservation + Regression Control + Agent Evolution + Model-Free Optimization",
-    "link": "https://arxiv.org/pdf/2611.23476"
-  },
-  {
-    "title": "Engineering the Memory of Self-Improving AI",
-    "summary": "From isolated recursive optimization to continual improvement—preserving the rationale, evidence, and outcomes of agent-harness evolution across changing models and benchmarks.",
-    "category": "Self-Improving AI + Agent Memory + Harness Evolution + Recursive Optimization + Continual Improvement + Persistent Memory + Evolution History + Knowledge Retention + Agent Harness Engineering",
-    "link": "https://arxiv.org/pdf/2611.18856"
-  },
-  {
-    "title": "Can LLM Agents Organize Their Own Memory? From Context Retrieval to Self-Organizing Intelligence",
-    "summary": "Engineering persistent AI memory through agent-driven knowledge organization, runtime validation, and controlled access—transforming fragmented information into structured, reusable intelligence.",
-    "category": "Agentic Memory + LLM Agents + Self-Organizing Intelligence + Persistent Memory + Knowledge Organization + Context Retrieval + Runtime Validation + Memory Management + Controlled Access + Long-Horizon Reasoning",
-    "link": "https://arxiv.org/pdf/2611.11929v1"
-  },
-  {
-    "title": "AgentBaton: Engineering Intelligence Allocation in Agentic AI",
-    "summary": "From expensive model dependency to adaptive collaboration—orchestrating capability handoffs to maximize accuracy, execution efficiency, and inference economics.",
-    "category": "Agentic AI + Model Collaboration + Capability Routing + Agent Handoffs + Adaptive Orchestration + Intelligence Allocation + Multi-Agent Systems + Inference Economics + Execution Efficiency + Model Selection",
-    "link": "https://arxiv.org/pdf/2610.35959v1"
-  },
-  {
-    "title": "EMMA: Engineering Governed Evolution in Multi-Agent AI",
-    "summary": "From uncontrolled agent expansion to failure-driven intelligence—architecting systems that learn through precision, bounded adaptation, and reusable memory.",
-    "category": "Multi-Agent Systems + Agent Evolution + Governed AI + Failure-Driven Learning + Bounded Adaptation + Agent Memory + Multi-Agent Orchestration + Self-Improving AI + Adaptive Intelligence",
-    "link": "https://arxiv.org/pdf/2610.35966v1"
-  },
-  {
-    "title": "Retriever-Free Retrieval: Engineering Intelligence Beyond Search",
-    "summary": "From retrieving information to deciding what matters—rethinking document intelligence through learned retrieval decisions, adaptive reasoning, and more capable LLM systems.",
-    "category": "Retriever-Free Retrieval + Document Intelligence + Learned Retrieval Decisions + Adaptive Reasoning + Retrieval-Augmented Generation + LLM Architecture + Information Retrieval + Context Intelligence + Search Optimization",
-    "link": "https://arxiv.org/pdf/2610.35868"
-  },
-  {
-    "title": "The Delegation Gap: Engineering Trustworthy Agentic AI",
-    "summary": "From autonomous capability to governed execution—closing the gap between what enterprises delegate, what AI agents deliver, and what they can verify.",
-    "category": "Agentic AI + Enterprise AI Governance + AI Delegation + Trustworthy AI + Agent Reliability + Human-Agent Collaboration + Execution Verification + AI Accountability + Autonomous Systems + Enterprise Agentic AI",
-    "link": "https://arxiv.org/pdf/2610.34748"
-  },
-  {
-    "title": "HarnessMM: Engineering Self-Improving AI Execution",
-    "summary": "From redundant reasoning to guarded decision reuse—optimizing the economics of agentic intelligence through harness-level execution efficiency.",
-    "category": "Agent Harness Engineering + Self-Improving AI + Reasoning Optimization + Decision Reuse + Execution Efficiency + Token Efficiency + Agentic Systems + Inference Economics + Computational Efficiency",
-    "link": "https://arxiv.org/pdf/2610.32813v1"
   }
 ]
